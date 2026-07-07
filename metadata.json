@@ -1,0 +1,6 @@
+{
+  "name": "Content Pilot",
+  "description": "Platform AI pintar pembuat konten desain premium, caption copywriting, dan landing page instan untuk pelaku UMKM Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
